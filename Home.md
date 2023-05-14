@@ -1,1 +1,7 @@
-Welcome to the RoadChina wiki!
+# 道路中国
+
+Hi！这里是道路中国官方wiki。
+
+## 语言 Language
+* English(EN)
+* 日本語(JP)
