@@ -4,4 +4,4 @@ Hi！这里是道路中国官方wiki。
 
 ## 语言 Language
 * English(EN)
-* 日本語(JP)
+* 日本語(JP)(Need translate)
